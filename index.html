@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="陈柔羽 · 2027 届应用统计学本科个人技术主页｜广州数据分析、统计建模与风险控制实习作品集" />
+  <title>陈柔羽 | 数据分析 · 统计建模 · 风险控制作品集</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#about" class="brand" aria-label="返回顶部">
+        <span class="brand-mark">CR</span>
+        <span class="brand-text">
+          <strong data-profile="name">陈柔羽</strong>
+          <span class="brand-sub">Data &amp; Statistics</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="切换导航菜单" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="主导航">
+        <a href="#about" class="nav-link active">关于我</a>
+        <a href="#skills" class="nav-link">核心技能</a>
+        <a href="#projects" class="nav-link">实战项目</a>
+        <a href="#academic" class="nav-link">学术与竞赛</a>
+        <a href="#contact" class="nav-link">联系与简历</a>
+        <a href="assets/resume.pdf" class="btn btn-primary btn-sm nav-resume-btn" data-profile-href="resumeUrl" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          下载简历 PDF
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏 Hero 区 -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            求职意向 · 广州
+          </div>
+          <h1 class="hero-title">
+            <span data-profile="name">陈柔羽</span>
+            <span class="hero-role" data-profile="subtitle">2027 届应用统计学本科 · 广州数据分析 / 统计建模 / 风险控制实习</span>
+          </h1>
+          <p class="hero-desc" data-profile="bio">
+            应用统计学本科在读，注重<strong>统计推断严谨性</strong>与<strong>商业决策落地</strong>的结合。熟练运用 SQL、Python 与统计建模方法，完成从数据清洗、假设检验、多重共线性诊断到机器学习预测与成本收益阈值寻优的端到端分析闭环。
+          </p>
+
+          <!-- 状态标签 -->
+          <div class="status-tags" aria-label="到岗状态">
+            <span class="status-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              2027 春节后可立即到岗
+            </span>
+            <span class="status-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              每周出勤 4-5 天
+            </span>
+            <span class="status-tag status-tag-accent">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              可连续实习 3-6 个月 · 寻求转正
+            </span>
+          </div>
+
+          <!-- 行动按钮 -->
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="copyEmailHeroBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>一键复制邮箱</span>
+            </button>
+
+            <a href="https://github.com/chenrouyu761-netizen" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-profile-href="githubUrl">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0.3C5.37 0.3 0 5.67 0 12.3c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.1 24 17.6 24 12.3 24 5.67 18.63 0.3 12 0.3z"></path>
+              </svg>
+              <span>GitHub 主页</span>
+            </a>
+
+            <a href="#projects" class="btn btn-ghost">
+              查看实战项目 ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- 右侧关键量化概览卡片 -->
+        <aside class="hero-summary-card" aria-label="核心能力与项目亮点">
+          <div class="summary-card-header">
+            <span class="summary-badge">Portfolio Snapshot</span>
+            <span class="summary-city">Guangzhou, CN</span>
+          </div>
+          <div class="summary-metrics">
+            <div class="summary-metric">
+              <span class="metric-value">0.8377</span>
+              <span class="metric-label">XGBoost 流失预测 ROC-AUC</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-value">+22.9%</span>
+              <span class="metric-label">最优阈值净收益提升（¥10,710）</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-value">397,884</span>
+              <span class="metric-label">电商清洗后有效交易流水（£8.91M）</span>
+            </div>
+            <div class="summary-metric">
+              <span class="metric-value">64.94%</span>
+              <span class="metric-label">16.6% 核心 VIP 客群 GMV 贡献</span>
+            </div>
+          </div>
+          <div class="summary-footer">
+            <span>全量指标均来源于真实公开数据集端到端复现</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 核心技能区 -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CORE COMPETENCIES</span>
+          <h2 class="section-title">核心技能栈</h2>
+          <p class="section-subtitle">围绕数据提取、统计建模与商业决策三大链路构建扎实的方法论与工程实现能力。</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">数据提取与处理</h3>
+            <p class="card-text">熟练编写复杂 SQL 查询与自动化清洗流水线，确保底层口径一致、指标可追溯。</p>
+            <ul class="skill-list">
+              <li><strong>SQL 窗口函数与 CTE</strong>：ROW_NUMBER / 排名聚合、跨期对比、多表关联建库与索引优化</li>
+              <li><strong>Cohort 同期群留存</strong>：基于首单队列构建月度留存矩阵与生命周期流失诊断</li>
+              <li><strong>Excel 与数据治理</strong>：数据透视表、异常值/退单口径拆解、跨表核对与自动化报表</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="card-title">统计推断与预测建模</h3>
+            <p class="card-text">扎实的统计学理论功底，兼顾模型的可解释性（归因分析）与非线性排序精度。</p>
+            <ul class="skill-list">
+              <li><strong>Python / R 科学计算</strong>：pandas、numpy、scipy、statsmodels、scikit-learn、XGBoost</li>
+              <li><strong>统计检验与共线性排查</strong>：正态性检验、Mann-Whitney U、卡方检验、效应量与迭代 VIF 筛选</li>
+              <li><strong>二分类与聚类建模</strong>：逻辑回归（Odds Ratio / 95% CI）、XGBoost、K-Means 轮廓系数与手肘法选型</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="card-title">商业决策与可视化</h3>
+            <p class="card-text">拒绝“唯 AUC 论”，将模型概率转化为可量化 ROI 与精细化运营/风控动作。</p>
+            <ul class="skill-list">
+              <li><strong>RFM 客户价值分层</strong>：对数变换标准化聚类、二八效应量化、高价值锁客与流失预警策略</li>
+              <li><strong>成本收益阈值决策</strong>：构建期望净收益目标函数，突破默认 0.50 阈值陷阱，优化营销 ROI</li>
+              <li><strong>Matplotlib &amp; BI 可视化</strong>：热力图、森林图、双轴趋势图、ROC 与收益曲线，输出决策级报告</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 实战项目展示区（重点模块） -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">FEATURED PROJECTS</span>
+          <h2 class="section-title">端到端实战项目</h2>
+          <p class="section-subtitle">所有项目均基于真实公开数据集独立完成，点击卡片可查看完整分析报告与可放大高清图表画廊。</p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 项目卡片由 script.js 基于真实项目数据动态渲染，确保数据与弹窗完全同步 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 学术与研究经历区 -->
+    <section class="section" id="academic">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ACADEMIC &amp; RESEARCH</span>
+          <h2 class="section-title">学术背景与研究方向</h2>
+          <p class="section-subtitle">系统化的数理统计课程训练与实证研究积累，为风控建模与商业分析提供坚实底座。</p>
+        </div>
+
+        <div class="academic-grid">
+          <article class="card academic-card">
+            <div class="academic-header">
+              <span class="pill">本科主修 · 2023 – 2027</span>
+              <h3 class="card-title">应用统计学核心课程体系</h3>
+            </div>
+            <p class="card-text">
+              围绕概率论、统计推断与计量建模构建核心课程矩阵，擅长将课堂统计理论直接迁移至真实业务数据的清洗、检验与预测场景。
+            </p>
+            <div class="course-tags">
+              <span class="course-tag">多元统计分析</span>
+              <span class="course-tag">应用回归分析</span>
+              <span class="course-tag">抽样技术</span>
+              <span class="course-tag">时间序列分析</span>
+              <span class="course-tag">概率论与数理统计</span>
+              <span class="course-tag">非参数统计</span>
+              <span class="course-tag">计量经济学</span>
+              <span class="course-tag">数据库原理与 SQL</span>
+            </div>
+          </article>
+
+          <article class="card academic-card">
+            <div class="academic-header">
+              <span class="pill pill-accent">毕业论文研究方向</span>
+              <h3 class="card-title" data-profile="thesisTitle">广东省 21 市外贸竞争力影响因素实证研究</h3>
+            </div>
+            <p class="card-text" data-profile="thesisDesc">
+              立足粤港澳大湾区与广东省 21 个地级市面板数据，综合运用多元统计评价（主成分/因子分析或熵权法）与回归计量模型，量化分析区域产业结构、区位要素与外贸竞争力的空间分异及驱动机制。
+            </p>
+            <ul class="academic-points">
+              <li><strong>研究方法</strong>：多指标综合评价体系构建、多重共线性诊断与面板/多元回归实证检验</li>
+              <li><strong>竞赛与拓展（预留）</strong>：可在此补充全国大学生市场调查与分析大赛、数学建模竞赛或统计建模大赛奖项</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系与简历区 -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-info">
+            <span class="section-kicker">GET IN TOUCH</span>
+            <h2 class="section-title">欢迎联系与面试邀约</h2>
+            <p class="section-subtitle">
+              正在寻找广州地区 <strong>数据分析 / 统计建模 / 风险控制</strong> 实习机会，2027 年春节后可立即到岗，每周可出勤 4–5 天，期待与团队共同创造业务价值。
+            </p>
+            <div class="contact-meta">
+              <div class="contact-item">
+                <span class="contact-label">电子邮箱</span>
+                <span class="contact-value" data-profile="email">3157282415@qq.com</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">期望地点</span>
+                <span class="contact-value">广东省广州市（支持线下面试与全职实习）</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="copyEmailFooterBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              一键复制邮箱
+            </button>
+            <a href="assets/resume.pdf" class="btn btn-outline btn-lg" data-profile-href="resumeUrl" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              下载个人简历 PDF
+            </a>
+            <a href="https://github.com/chenrouyu761-netizen" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg" data-profile-href="githubUrl">
+              访问 GitHub 代码仓库 →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear">2026</span> <span data-profile="name">陈柔羽</span> · 应用统计学个人技术主页</p>
+      <p class="footer-note">Built with Pure HTML5 / CSS3 / Vanilla JS · Ready for GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- 项目详情模态框 (Modal) -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modalCategory"></span>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeModalBtn" aria-label="关闭项目详情">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- 动态注入完整项目报告与图表画廊 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 高清图表灯箱 (Lightbox) -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="高清图表预览" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭大图">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="上一张图表">‹</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption class="lightbox-caption">
+        <span id="lightboxTitle"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="下一张图表">›</button>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
